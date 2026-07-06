@@ -1,0 +1,28 @@
+VendorBridge ERP Server Links:
+
+Frontend Website (User Interface):
+👉 Link: http://127.0.0.1:8080
+
+Backend API Server (JSON API):
+👉 Link: http://127.0.0.1:5001
+
+Interactive Swagger API Documentation:
+👉 Link: http://127.0.0.1:5001/api-docs
+
+Test Login Credentials:
+-------------------------
+Admin:
+Email: admin@vendorbridge.com
+Password: admin123
+
+Procurement Officer:
+Email: officer@vendorbridge.com
+Password: officer123
+
+Manager:
+Email: manager@vendorbridge.com
+Password: manager123
+
+Vendor (ABC Suppliers):
+Email: john@abcsuppliers.com
+Password: vendor123
